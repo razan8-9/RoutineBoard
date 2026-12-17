@@ -1,0 +1,59 @@
+/* Print layout: one clean sheet, black on white, no app chrome.
+   Pictograms print as outlines so a home printer in black-and-white
+   mode still produces a readable board. */
+
+@page { margin: 14mm; }
+
+body { background: #ffffff !important; color: #000000 !important; font-size: 12pt; }
+
+.app-header, .tabs, .status, .app-main, .app-footer { display: none !important; }
+
+#print-sheet { display: block !important; }
+
+#print-sheet h1 { font-size: 22pt; margin: 0 0 4mm; }
+#print-sheet .print-sub { color: #333; margin: 0 0 6mm; }
+
+.print-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5mm;
+}
+.print-step {
+  border: 1.5pt solid #000;
+  border-radius: 4mm;
+  padding: 4mm;
+  text-align: center;
+  break-inside: avoid;
+}
+.print-step .pic {
+  width: 26mm; height: 26mm; margin: 0 auto 2mm;
+  background: #ffffff !important; color: #000000 !important;
+  border: 1.2pt solid #000; border-radius: 4mm;
+  display: grid; place-items: center;
+}
+.print-step .pic svg { width: 19mm; height: 19mm; }
+.print-step .num { font-weight: 700; color: #333; }
+.print-step .label { font-weight: 700; font-size: 13pt; margin: 1mm 0; }
+.print-step .meta { color: #333; font-size: 10pt; }
+.print-step .tick {
+  width: 7mm; height: 7mm; margin: 2.5mm auto 0;
+  border: 1.5pt solid #000; border-radius: 1.5mm;
+}
+
+.print-page {
+  border: 1.5pt solid #000;
+  border-radius: 4mm;
+  padding: 6mm;
+  margin-bottom: 6mm;
+  text-align: center;
+  break-inside: avoid;
+}
+.print-page .pic {
+  width: 34mm; height: 34mm; margin: 0 auto 3mm;
+  background: #ffffff !important; color: #000000 !important;
+  border: 1.2pt solid #000; border-radius: 5mm;
+  display: grid; place-items: center;
+}
+.print-page .pic svg { width: 25mm; height: 25mm; }
+.print-page p { font-size: 15pt; font-weight: 600; margin: 0; }
+.print-page .page-num { color: #333; font-size: 10pt; margin-top: 3mm; }

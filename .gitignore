@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+*.log
+# Binary previews are generated locally; the committed preview is the SVG.
+preview/app-preview.png
+preview/app-preview.gif

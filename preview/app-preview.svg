@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="1200" height="800" fill="#f4f1ea"/>
+<text x="48" y="66" font-size="40" font-weight="800" fill="#2f3532">RoutineBoard</text>
+<text x="48" y="98" font-size="19" fill="#5d6660">Visual routines and social stories, built in minutes.</text>
+<rect x="48" y="122" width="118" height="42" rx="21" fill="#3e7c6b" stroke="#3e7c6b" stroke-width="2"/>
+<text x="107" y="150" font-size="18" font-weight="700" text-anchor="middle" fill="#ffffff">Schedule</text>
+<rect x="180" y="122" width="160" height="42" rx="21" fill="#fffdf8" stroke="#d8d0bf" stroke-width="2"/>
+<text x="260" y="150" font-size="18" font-weight="700" text-anchor="middle" fill="#2f3532">First – Then</text>
+<rect x="354" y="122" width="160" height="42" rx="21" fill="#fffdf8" stroke="#d8d0bf" stroke-width="2"/>
+<text x="434" y="150" font-size="18" font-weight="700" text-anchor="middle" fill="#2f3532">Visual timer</text>
+<rect x="528" y="122" width="181" height="42" rx="21" fill="#fffdf8" stroke="#d8d0bf" stroke-width="2"/>
+<text x="618.5" y="150" font-size="18" font-weight="700" text-anchor="middle" fill="#2f3532">Social stories</text>
+<rect x="48" y="188" width="1104" height="528" rx="18" fill="#fffdf8" stroke="#d8d0bf" stroke-width="2"/>
+<text x="80" y="238" font-size="28" font-weight="800" fill="#2f3532">Morning routine</text>
+<text x="1120" y="238" font-size="19" font-weight="700" text-anchor="end" fill="#2f3532">3 of 8 done</text>
+<rect x="80" y="256" width="1040" height="18" rx="9" fill="#efe9dd" stroke="#d8d0bf"/>
+<rect x="80" y="256" width="390" height="18" rx="9" fill="#3e7c6b"/>
+<text x="80" y="304" font-size="18" fill="#5d6660">Next up: Eat breakfast. Planned time: about 1 h 6 min.</text>
+<g opacity="0.62">
+<rect x="80" y="326" width="248" height="178" rx="16" fill="#ffffff" stroke="#d8d0bf" stroke-width="2"/>
+<text x="96" y="356" font-size="19" font-weight="800" fill="#5d6660">1</text>
+<rect x="162" y="340" width="84" height="84" rx="20" fill="#fdeec9"/>
+<g transform="translate(171.0 349.0) scale(1.031)" fill="none" stroke="#8a6414" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="34" r="11"/><line x1="32" y1="12" x2="32" y2="17"/><line x1="14" y1="20" x2="18" y2="24"/><line x1="50" y1="20" x2="46" y2="24"/><line x1="10" y1="34" x2="15" y2="34"/><line x1="54" y1="34" x2="49" y2="34"/><line x1="16" y1="54" x2="48" y2="54"/></g>
+<text x="204" y="454" font-size="20" font-weight="700" text-anchor="middle" fill="#2f3532" text-decoration="line-through">Wake up</text>
+<text x="204" y="480" font-size="16" text-anchor="middle" fill="#5d6660">✓ Done · 5 minutes</text>
+</g>
+<g opacity="0.62">
+<rect x="344" y="326" width="248" height="178" rx="16" fill="#ffffff" stroke="#d8d0bf" stroke-width="2"/>
+<text x="360" y="356" font-size="19" font-weight="800" fill="#5d6660">2</text>
+<rect x="426" y="340" width="84" height="84" rx="20" fill="#d7f0f2"/>
+<g transform="translate(435.0 349.0) scale(1.031)" fill="none" stroke="#1d6a73" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M32 8c8 12 14 20 14 29a14 14 0 1 1-28 0c0-9 6-17 14-29Z"/><path d="M25 40a7 7 0 0 0 6 7"/></g>
+<text x="468" y="454" font-size="20" font-weight="700" text-anchor="middle" fill="#2f3532" text-decoration="line-through">Wash hands and face</text>
+<text x="468" y="480" font-size="16" text-anchor="middle" fill="#5d6660">✓ Done · 5 minutes</text>
+</g>
+<g opacity="0.62">
+<rect x="608" y="326" width="248" height="178" rx="16" fill="#ffffff" stroke="#d8d0bf" stroke-width="2"/>
+<text x="624" y="356" font-size="19" font-weight="800" fill="#5d6660">3</text>
+<rect x="690" y="340" width="84" height="84" rx="20" fill="#e4def7"/>
+<g transform="translate(699.0 349.0) scale(1.031)" fill="none" stroke="#4c3f8f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M24 12 12 22l7 8 5-4v26h16V26l5 4 7-8-12-10a8 8 0 0 1-16 0Z"/></g>
+<text x="732" y="454" font-size="20" font-weight="700" text-anchor="middle" fill="#2f3532" text-decoration="line-through">Get dressed</text>
+<text x="732" y="480" font-size="16" text-anchor="middle" fill="#5d6660">✓ Done · 10 minutes</text>
+</g>
+<g opacity="1">
+<rect x="872" y="326" width="248" height="178" rx="16" fill="#ffffff" stroke="#3e7c6b" stroke-width="3.5"/>
+<text x="888" y="356" font-size="19" font-weight="800" fill="#5d6660">4</text>
+<rect x="954" y="340" width="84" height="84" rx="20" fill="#fde3cf"/>
+<g transform="translate(963.0 349.0) scale(1.031)" fill="none" stroke="#95501d" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 30h40c0 12-8 20-20 20S12 42 12 30Z"/><line x1="8" y1="30" x2="56" y2="30"/><path d="M24 22c0-4 4-4 4-8M36 22c0-4 4-4 4-8"/></g>
+<text x="996" y="454" font-size="20" font-weight="700" text-anchor="middle" fill="#2f3532" >Eat breakfast</text>
+<text x="996" y="480" font-size="16" text-anchor="middle" fill="#5d6660">15 minutes</text>
+</g>
+<g opacity="1">
+<rect x="80" y="520" width="248" height="178" rx="16" fill="#ffffff" stroke="#d8d0bf" stroke-width="2"/>
+<text x="96" y="550" font-size="19" font-weight="800" fill="#5d6660">5</text>
+<rect x="162" y="534" width="84" height="84" rx="20" fill="#d9eef5"/>
+<g transform="translate(171.0 543.0) scale(1.031)" fill="none" stroke="#1f637c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 14c-6 0-9 5-8 11 1 7 3 25 7 25 3 0 3-12 7-12s4 12 7 12c4 0 6-18 7-25 1-6-2-11-8-11-4 0-5 2-6 2s-2-2-6-2Z"/><line x1="24" y1="24" x2="24" y2="24.1"/><line x1="40" y1="24" x2="40" y2="24.1"/></g>
+<text x="204" y="648" font-size="20" font-weight="700" text-anchor="middle" fill="#2f3532" >Brush teeth</text>
+<text x="204" y="674" font-size="16" text-anchor="middle" fill="#5d6660">3 minutes</text>
+</g>
+<g opacity="1">
+<rect x="344" y="520" width="248" height="178" rx="16" fill="#ffffff" stroke="#d8d0bf" stroke-width="2"/>
+<text x="360" y="550" font-size="19" font-weight="800" fill="#5d6660">6</text>
+<rect x="426" y="534" width="84" height="84" rx="20" fill="#ddefd8"/>
+<g transform="translate(435.0 543.0) scale(1.031)" fill="none" stroke="#37663a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="16" y="18" width="32" height="36" rx="9"/><path d="M25 18v-3a7 7 0 0 1 14 0v3"/><rect x="24" y="34" width="16" height="13" rx="4"/></g>
+<text x="468" y="648" font-size="20" font-weight="700" text-anchor="middle" fill="#2f3532" >Pack my bag</text>
+<text x="468" y="674" font-size="16" text-anchor="middle" fill="#5d6660">5 minutes</text>
+</g>
+<g opacity="1">
+<rect x="608" y="520" width="248" height="178" rx="16" fill="#ffffff" stroke="#d8d0bf" stroke-width="2"/>
+<text x="624" y="550" font-size="19" font-weight="800" fill="#5d6660">7</text>
+<rect x="690" y="534" width="84" height="84" rx="20" fill="#f9dede"/>
+<g transform="translate(699.0 543.0) scale(1.031)" fill="none" stroke="#8c3434" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 44V26c8 0 12 4 16 8 4 3 10 5 18 6 6 1 10 3 10 7v3H10Z"/><line x1="10" y1="50" x2="54" y2="50"/><line x1="20" y1="34" x2="26" y2="30"/><line x1="26" y1="39" x2="32" y2="35"/></g>
+<text x="732" y="648" font-size="20" font-weight="700" text-anchor="middle" fill="#2f3532" >Shoes on</text>
+<text x="732" y="674" font-size="16" text-anchor="middle" fill="#5d6660">3 minutes</text>
+</g>
+<g opacity="1">
+<rect x="872" y="520" width="248" height="178" rx="16" fill="#ffffff" stroke="#d8d0bf" stroke-width="2"/>
+<text x="888" y="550" font-size="19" font-weight="800" fill="#5d6660">8</text>
+<rect x="954" y="534" width="84" height="84" rx="20" fill="#fff0bf"/>
+<g transform="translate(963.0 543.0) scale(1.031)" fill="none" stroke="#7d6410" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="12" width="40" height="34" rx="6"/><line x1="12" y1="28" x2="52" y2="28"/><line x1="25" y1="12" x2="25" y2="28"/><line x1="39" y1="12" x2="39" y2="28"/><circle cx="21" cy="50" r="4"/><circle cx="43" cy="50" r="4"/><line x1="17" y1="38" x2="21" y2="38"/><line x1="43" y1="38" x2="47" y2="38"/></g>
+<text x="996" y="648" font-size="20" font-weight="700" text-anchor="middle" fill="#2f3532" >Ride the bus</text>
+<text x="996" y="674" font-size="16" text-anchor="middle" fill="#5d6660">20 minutes</text>
+</g>
+<text x="48" y="762" font-size="17" fill="#5d6660">App preview — the sample morning routine, rendered from the app's own pictogram library and sample data.</text>
+</svg>

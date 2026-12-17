@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RoutineBoard — visual routines and social stories</title>
+<meta name="description" content="Build step-by-step visual schedules, First–Then boards, visual timers, and social stories. Works offline, prints cleanly, and keeps everything on your device.">
+<link rel="stylesheet" href="src/styles.css">
+<link rel="stylesheet" href="src/print.css" media="print">
+</head>
+<body data-theme="calm" data-motion="auto">
+<header class="app-header">
+  <div class="brand">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="6" y="10" width="15" height="15" rx="4"/><rect x="25" y="10" width="15" height="15" rx="4"/><rect x="44" y="10" width="14" height="15" rx="4"/>
+        <path d="M11 40l4 4 7-8"/><path d="M28 44h30"/><path d="M28 54h20"/>
+      </svg>
+    </span>
+    <div>
+      <h1>RoutineBoard</h1>
+      <p class="tagline">Visual routines and social stories, built in minutes.</p>
+    </div>
+  </div>
+  <div class="header-controls">
+    <label class="control">
+      <span>Look</span>
+      <select id="theme-select" aria-label="Colour and text theme">
+        <option value="calm">Calm</option>
+        <option value="contrast">High contrast</option>
+        <option value="large">Large text</option>
+      </select>
+    </label>
+    <label class="control check">
+      <input type="checkbox" id="motion-toggle">
+      <span>Reduce motion</span>
+    </label>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="Views">
+  <button type="button" class="tab" data-view="schedule" aria-current="page">Schedule</button>
+  <button type="button" class="tab" data-view="first-then">First – Then</button>
+  <button type="button" class="tab" data-view="timer">Visual timer</button>
+  <button type="button" class="tab" data-view="stories">Social stories</button>
+</nav>
+
+<p id="status" class="status" role="status" aria-live="polite"></p>
+
+<main id="app" class="app-main"></main>
+
+<footer class="app-footer">
+  <p>Everything you make stays on this device (browser storage). Use Export to
+  move a board to another device as a file. RoutineBoard is a visual support
+  tool for families and teachers — it does not diagnose, treat, or replace
+  professional advice.</p>
+</footer>
+
+<!-- Filled in just before printing; hidden on screen. -->
+<section id="print-sheet" aria-hidden="true"></section>
+
+<script src="src/cards.js"></script>
+<script src="src/timer.js"></script>
+<script src="src/validation.js"></script>
+<script src="src/schedule.js"></script>
+<script src="src/story.js"></script>
+<script src="src/sample.js"></script>
+<script src="src/storage.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>
